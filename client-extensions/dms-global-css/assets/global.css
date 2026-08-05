@@ -1,0 +1,597 @@
+/* Template level CSS   
+   This CSS is applied to all pages in the site. */
+
+   .dms-sidebar{
+    width:100%;
+    height:100%;
+    min-height:100vh;
+    color:#fff;
+    display:flex;
+    flex-direction:column;
+    overflow-y:auto;
+}
+
+/* Collapsed Sidebar */
+
+.dashboard-sidebar.collapsed{
+
+    width:80px;
+}
+
+.dashboard-sidebar.collapsed .logo-text{
+
+    display:none;
+}
+
+.dashboard-sidebar.collapsed .nav-item span:last-child{
+
+    display:none;
+}
+
+.dashboard-sidebar.collapsed .sidebar-logo{
+
+    justify-content:center;
+}
+
+.dashboard-sidebar.collapsed .nav-item{
+
+    justify-content:center;
+    padding:13px 0;
+}
+
+.dashboard-sidebar.collapsed .sidebar-collapse{
+
+    justify-content:center;
+}
+
+/* Top Section */
+
+.sidebar-top{
+flex:1;
+    padding:24px 18px;
+}
+
+.sidebar-logo{
+
+    display:flex;
+    align-items:center;
+    gap:12px;
+
+    margin-bottom:40px;
+
+    font-size:24px;
+    font-weight:700;
+
+    transition:.3s;
+}
+
+.logo-icon{
+
+    font-size:28px;
+}
+
+/* Navigation */
+
+.sidebar-nav{
+
+    display:flex;
+    flex-direction:column;
+    gap:6px;
+}
+
+.nav-item{
+
+    display:flex;
+    align-items:center;
+    gap:14px;
+
+    text-decoration:none;
+    color:#CBD5E1;
+
+    padding:13px 16px;
+
+    border-radius:12px;
+
+    transition:.25s;
+}
+
+.nav-item:hover{
+
+    background:#1E293B;
+
+    color:#fff;
+}
+
+.nav-item.active{
+
+    background:#2563EB;
+
+    color:#fff;
+}
+
+.icon{
+
+    width:22px;
+
+    text-align:center;
+
+    font-size:18px;
+
+    flex-shrink:0;
+}
+
+/* Section Title */
+
+.sidebar-section-title{
+
+    margin:35px 15px 15px;
+
+    color:#64748B;
+
+    text-transform:uppercase;
+
+    font-size:12px;
+
+    letter-spacing:1px;
+}
+
+/* Footer */
+
+.sidebar-footer{
+
+    padding:22px;
+
+    border-top:1px solid rgba(255,255,255,.08);
+}
+
+.storage-title{
+
+    margin-bottom:10px;
+
+    font-weight:600;
+}
+
+.progress{
+
+    width:100%;
+    height:8px;
+
+    background:#1E293B;
+
+    border-radius:20px;
+
+    overflow:hidden;
+}
+
+.progress-fill{
+
+    width:68%;
+    height:100%;
+
+    background:#3B82F6;
+}
+
+.storage-info{
+
+    display:flex;
+    justify-content:space-between;
+
+    margin:12px 0 18px;
+
+    font-size:13px;
+
+    color:#CBD5E1;
+}
+
+.upgrade-btn{
+
+    width:100%;
+    height:42px;
+
+    border:none;
+
+    border-radius:10px;
+
+    background:#2563EB;
+
+    color:#fff;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:.3s;
+}
+
+.upgrade-btn:hover{
+
+    background:#1D4ED8;
+}
+
+/* Collapse Button */
+
+.sidebar-collapse{
+
+    padding:20px;
+
+    border-top:1px solid rgba(255,255,255,.08);
+
+    display:flex;
+
+    justify-content:center;
+}
+
+.collapse-btn{
+
+    width:42px;
+    height:42px;
+
+    border:none;
+
+    border-radius:50%;
+
+    cursor:pointer;
+
+    background:#1E293B;
+
+    color:#CBD5E1;
+
+    font-size:18px;
+
+    transition:.25s;
+}
+
+.collapse-btn:hover{
+
+    background:#2563EB;
+
+    color:#fff;
+}
+
+
+/* Fragment level CSS */
+
+
+/* Dashboard  */
+
+
+
+.dashboard-layout{
+
+    display:grid;
+
+    grid-template-columns:280px 1fr;
+
+    min-height:100vh;
+
+    background:#F8FAFC;
+
+}
+
+.dashboard-sidebar{
+
+  width:280px;
+
+    background:#0F172A;
+
+    min-height:100vh;
+
+    overflow-y:auto;
+
+    transition:width .3s ease;
+
+}
+
+.dashboard-content{
+
+    min-height:100vh;
+
+    overflow-x:hidden;
+
+    overflow-y:auto;
+
+    padding:24px;
+
+    background:#F8FAFC;
+
+}
+
+/* KPI */
+
+
+.kpi-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(4,1fr);
+
+    gap:24px;
+
+    margin-bottom:30px;
+
+}
+
+.kpi-card{
+
+    background:#fff;
+
+    border-radius:16px;
+
+    padding:24px;
+
+    box-shadow:0 4px 20px rgba(15,23,42,.05);
+
+    border:1px solid #E5E7EB;
+
+}
+
+.kpi-title{
+
+    font-size:14px;
+
+    color:#64748B;
+
+    margin-bottom:18px;
+
+}
+
+.kpi-value{
+
+    font-size:34px;
+
+    font-weight:700;
+
+    color:#0F172A;
+
+    margin-bottom:20px;
+
+}
+
+.kpi-footer{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    font-size:13px;
+
+    color:#64748B;
+
+}
+
+.positive{
+
+    color:#16A34A;
+
+    font-weight:600;
+
+}
+
+.progress{
+
+    width:100%;
+
+    height:8px;
+
+    background:#E2E8F0;
+
+    border-radius:20px;
+
+    overflow:hidden;
+
+    margin-bottom:18px;
+
+}
+
+.progress-fill{
+
+    width:68%;
+
+    height:100%;
+
+    background:#2563EB;
+
+}
+
+
+/* Header */
+
+
+.dms-header{
+
+    height:72px;
+
+    background:#fff;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:0 32px;
+
+    border-bottom:1px solid #E8EDF3;
+
+    position:sticky;
+
+    top:0;
+
+    z-index:800;
+}
+
+.header-left{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:20px;
+}
+
+.logo{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:12px;
+
+    font-size:22px;
+
+    font-weight:700;
+
+    color:#2563EB;
+}
+
+.logo img{
+
+    width:38px;
+}
+
+.menu-toggle{
+
+    border:none;
+
+    background:none;
+
+    font-size:24px;
+
+    cursor:pointer;
+}
+
+.header-center{
+
+    flex:1;
+
+    display:flex;
+
+    justify-content:center;
+}
+
+.search-box{
+
+    width:500px;
+
+    position:relative;
+}
+
+.search-box input{
+
+    width:100%;
+
+    height:46px;
+
+    border-radius:12px;
+
+    border:1px solid #D9E2EC;
+
+    padding-left:46px;
+
+    font-size:15px;
+}
+
+.search-icon{
+
+    width:18px;
+
+    position:absolute;
+
+    left:16px;
+
+    top:14px;
+
+    color:#64748B;
+}
+
+.header-right{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:24px;
+}
+
+.icon-btn{
+
+    width:42px;
+
+    height:42px;
+
+    border:none;
+
+    border-radius:50%;
+
+    background:#F5F7FA;
+
+    cursor:pointer;
+
+    position:relative;
+
+    font-size:20px;
+}
+
+.badge{
+
+    position:absolute;
+
+    right:-4px;
+
+    top:-4px;
+
+    width:18px;
+
+    height:18px;
+
+    background:#EF4444;
+
+    color:white;
+
+    border-radius:50%;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    font-size:11px;
+}
+
+.profile{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:12px;
+}
+
+.avatar{
+
+    width:42px;
+
+    height:42px;
+
+    border-radius:50%;
+}
+
+.profile-info{
+
+    display:flex;
+
+    flex-direction:column;
+}
+
+.profile-info strong{
+
+    font-size:14px;
+}
+
+.profile-info small{
+
+    color:#64748B;
+}
