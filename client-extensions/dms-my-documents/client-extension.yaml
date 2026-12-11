@@ -2,11 +2,11 @@ assemble:
   - from: dist
     into: static
 
-dms-dashboard-table:
-  name: DMS Dashboard Table
+dms-my-documents:
+  name: DMS My Documents
   type: customElement
-  htmlElementName: dms-dashboard-table
-  friendlyURLMapping: dms-dashboard-table
+  htmlElementName: dms-my-documents
+  friendlyURLMapping: dms-my-documents
   portletCategoryName: category.client-extensions
   instanceable: false
   urls:

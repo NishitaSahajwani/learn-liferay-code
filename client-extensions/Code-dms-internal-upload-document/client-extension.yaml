@@ -1,0 +1,13 @@
+assemble:
+    - from: build/static
+      into: static
+
+dms-upload-document:
+    cssURLs:
+        - css/main.css
+    htmlElementName: dms-upload-document
+    instanceable: true
+    name: DMS Upload Document (React Client Extension)
+    type: customElement
+    urls:
+        - js/main.js

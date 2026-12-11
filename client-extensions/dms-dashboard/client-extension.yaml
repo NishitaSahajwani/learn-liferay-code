@@ -1,0 +1,15 @@
+assemble:
+  - from: dist
+    into: static
+
+dms-dashboard:
+  name: DMS Dashboard
+  type: customElement
+  htmlElementName: dms-dashboard
+  friendlyURLMapping: dms-dashboard
+  portletCategoryName: category.client-extensions
+  instanceable: false
+  urls:
+    - index.js
+  cssURLs:
+    - index.css

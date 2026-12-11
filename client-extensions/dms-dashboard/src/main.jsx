@@ -22,7 +22,7 @@ class ReactCXElement extends HTMLElement {
   }
 }
 
-const ELEMENT_NAME = 'dms-dashboard-table';
+const ELEMENT_NAME = 'dms-dashboard';
 
 if (!customElements.get(ELEMENT_NAME)) {
   customElements.define(ELEMENT_NAME, ReactCXElement);
